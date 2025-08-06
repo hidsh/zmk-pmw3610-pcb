@@ -12,7 +12,8 @@ You can download `zmk.uf2` from the [Releases](https://github.com/hidsh/zmk-pmw3
 ## Connection to XIAO nRF52840
 ![schematic](img/connection-xiao-nrf.png)
 
-|Pin#  | name | connect to | refer to|
+## Pinout
+|Pin#  | name | connect to <br>XIAO-BLE| refer to|
 |-----:|:----:|:-----------|:---|
 |1     | VIN  | +3.3V      |-    |
 |2     | GND  | GND        |-    |
