@@ -1,6 +1,6 @@
-# ZMK sample project for pmw3610-pcb
+# ZMK Maropad example for pmw3610-pcb
 
-This project is for checking PMW3610 Breakout board [pmw3610-pcb](https://github.com/hidsh/pmw3610-pcb).
+This example is for checking PMW3610 Breakout board [pmw3610-pcb](https://github.com/hidsh/pmw3610-pcb).
 
 - board: seeeduino_xiao_ble (XIAO nRF52840)
 - shield: pmw3610-pcb
